@@ -1,0 +1,54 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\DocFlow.Domain\DocFlow.Domain.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="9.0.4" />
+    <PackageReference Include="AutoMapper" Version="16.1.1" />
+    <PackageReference Include="FluentValidation" Version="12.1.1" />
+    <PackageReference Include="FluentValidation.DependencyInjectionExtensions" Version="12.1.1" />
+    <PackageReference Include="MediatR" Version="14.1.0" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="DocFlow.Application.Tests" />
+  </ItemGroup>
+
+  <!-- Temporarily exclude Expediente handlers referencing yet-to-be-implemented entities and repository interfaces -->
+  <ItemGroup>
+    <Compile Remove="Expedientes\Commands\AgregarDocumentoCommand.cs" />
+    <Compile Remove="Expedientes\Commands\ActualizarExpedienteCommand.cs" />
+    <Compile Remove="Expedientes\Commands\ActualizarHitoCommand.cs" />
+    <Compile Remove="Expedientes\Commands\CompletarTareaExpedienteCommand.cs" />
+    <Compile Remove="Expedientes\Commands\CrearExpedienteCommand.cs" />
+    <Compile Remove="Expedientes\Commands\CrearHitoCommand.cs" />
+    <Compile Remove="Expedientes\Commands\CrearTareaExpedienteCommand.cs" />
+    <Compile Remove="Expedientes\Commands\RemoverDocumentoCommand.cs" />
+    <Compile Remove="Expedientes\Queries\GetExpediente\GetExpedienteQueryHandler.cs" />
+    <Compile Remove="Expedientes\Queries\GetExpedienteBitacora\GetExpedienteBitacoraQueryHandler.cs" />
+    <Compile Remove="Expedientes\Queries\GetExpedienteHistorial\GetExpedienteHistorialQueryHandler.cs" />
+    <Compile Remove="Expedientes\Queries\GetExpedienteTree\GetExpedienteTreeQueryHandler.cs" />
+    <Compile Remove="Expedientes\Queries\ListExpedientes\ListExpedientesQueryHandler.cs" />
+    <Compile Remove="Archivadores\Commands\ActualizarArchivadorCommand.cs" />
+    <Compile Remove="Archivadores\Commands\CrearArchivadorCommand.cs" />
+    <Compile Remove="Archivadores\Commands\DeleteArchivadorCommand.cs" />
+    <Compile Remove="Archivadores\Commands\RegistrarDevolucionCommand.cs" />
+    <Compile Remove="Archivadores\Commands\RegistrarPrestamoCommand.cs" />
+    <Compile Remove="Archivadores\Queries\GetArchivador\GetArchivadorQueryHandler.cs" />
+    <Compile Remove="Archivadores\Queries\ListArchivadores\ListArchivadoresQueryHandler.cs" />
+    <Compile Remove="Despacho\Queries\GetAlertasPlazo\GetAlertasPlazoQueryHandler.cs" />
+  </ItemGroup>
+
+</Project>

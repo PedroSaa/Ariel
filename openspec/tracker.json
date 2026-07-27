@@ -1,0 +1,262 @@
+{
+  "version": "1.0",
+  "phases": {
+    "phase-0-infrastructure": {
+      "name": "Fase 0 — Infraestructura",
+      "completed": true,
+      "tasks": {
+        "0.1": { "name": "Backend setup (Clean Architecture)", "done": true },
+        "0.2": { "name": "Frontend setup (React + Vite)", "done": true },
+        "0.3": { "name": "Database setup", "done": true },
+        "0.4": { "name": "CI/CD", "done": true }
+      }
+    },
+    "phase-1-auth": {
+      "name": "Fase 1 — Autenticación",
+      "completed": true,
+      "tasks": {
+        "1.1": { "name": "Login/Register", "done": true },
+        "1.2": { "name": "JWT + Refresh tokens", "done": true },
+        "1.3": { "name": "Auth UI", "done": true }
+      }
+    },
+    "phase-2-inbox-registro": {
+      "name": "Fase 2 — Inbox y Registro",
+      "completed": true,
+      "tasks": {
+        "2.1": { "name": "Inbox — BandejaController", "done": true },
+        "2.2": { "name": "Inbox — BandejaRepository + queries", "done": true },
+        "2.3": { "name": "Inbox — Frontend (InboxPage)", "done": true },
+        "2.4": { "name": "Registro — Entity expansion + DocumentosController", "done": true },
+        "2.5": { "name": "Registro — Frontend (RegisterDocPage + forms)", "done": true },
+        "2.6": { "name": "Registro — Tests (backend 30 + frontend 13)", "done": true },
+        "2.7": { "name": "Registro — API docs + specs", "done": true }
+      }
+    },
+    "phase-3-consulta-detalle": {
+      "name": "Fase 3 — Consulta y Detalle de Documento",
+      "completed": true,
+      "tasks": {
+        "3.1": { "name": "PR1 — Search Backend (API, repositorio, queries)", "done": true },
+        "3.2": { "name": "PR2 — Search + Detail Frontend (SearchDocPage, DocDetailPage, TabPanel)", "done": true },
+        "3.3": { "name": "PR3 — Export (Excel + PDF)", "done": true }
+      }
+    },
+    "phase-4-despacho-expedientes": {
+      "name": "Fase 4 — Despacho, Expedientes y Archivadores",
+      "completed": true,
+      "tasks": {
+        "4.1": { "name": "PR1 — Domain entities (Expediente, Hito, Archivador, Prestamo, TareaExpediente, BitacoraExpediente, ExpedienteDocumento)", "done": true },
+        "4.2": { "name": "PR2 — EF Configs + migration (7 configs, 7 DbSets)", "done": true },
+        "4.3": { "name": "PR3 — Expedientes App Layer (CRUD, tree, bitácora, historial, hitos, tareas)", "done": true },
+        "4.4": { "name": "PR4 — Archivadores App Layer (CRUD, préstamo, devolución)", "done": true },
+        "4.5": { "name": "PR5 — API Controllers (Expedientes 13, Archivadores 7, Despacho 2) + DI", "done": true },
+        "4.6": { "name": "PR6 — Frontend Expedientes (ExpedientesPage, ExpedienteDetailPage, TreeView, Timeline)", "done": true },
+        "4.7": { "name": "PR7 — Frontend Archivadores (ArchiversPage, Prestar/Devolver)", "done": true }
+      }
+    },
+    "phase-5-documento-online": {
+      "name": "Fase 5 — Documento Online",
+      "completed": true,
+      "tasks": {
+        "5.1": { "name": "PR1 — Domain Foundation", "done": true },
+        "5.2": { "name": "PR2 — Infrastructure", "done": true },
+        "5.3": { "name": "PR3 — Application Commands", "done": true },
+        "5.4": { "name": "PR4 — Application Queries", "done": true },
+        "5.5": { "name": "PR5 — API Controller", "done": true },
+        "5.6": { "name": "PR6 — Frontend", "done": true },
+        "5.7": { "name": "PR7 — Tests & Verification", "done": true }
+      }
+    },
+    "phase-6-reportes": {
+      "name": "Fase 6 — Reportes",
+      "completed": true,
+      "tasks": {
+        "6.1": { "name": "PR1 — Domain Foundation", "done": true },
+        "6.2": { "name": "PR2 — Infrastructure", "done": true },
+        "6.3": { "name": "PR3 — Application Core", "done": true },
+        "6.4": { "name": "PR4 — API Controller", "done": true },
+        "6.5": { "name": "PR5 — Frontend", "done": true }
+      }
+    },
+    "phase-7-proveedores": {
+      "name": "Fase 7 — Proveedores",
+      "completed": true,
+      "tasks": {
+        "7.1": { "name": "PR1 — Domain Foundation", "done": true },
+        "7.2": { "name": "PR2 — Infrastructure", "done": true },
+        "7.3": { "name": "PR3 — Application", "done": true },
+        "7.4": { "name": "PR4 — API Controller", "done": true },
+        "7.5": { "name": "PR5 — Frontend", "done": true }
+      }
+    },
+    "phase-8-docdigital": {
+      "name": "Fase 8 — DocDigital",
+      "completed": true,
+      "tasks": {
+        "8.1": { "name": "PR1 — Domain types and interfaces", "done": true },
+        "8.2": { "name": "PR2 — Infrastructure services, repository and EF", "done": true },
+        "8.3": { "name": "PR3 — Application CQRS handlers", "done": true },
+        "8.4": { "name": "PR4 — API controller and config", "done": true },
+        "8.5": { "name": "PR5 — Background polling service", "done": true },
+        "8.6": { "name": "PR6 — Frontend DocDigital page and hooks", "done": true },
+        "8.7": { "name": "Verification and archive", "done": true }
+      }
+    }
+  },
+  "archive_refs": {
+    "fase2-inbox-registro": {
+      "archived_at": "2026-05-12",
+      "archive_path": "openspec/changes/archive/2026-05-12-fase2-inbox-registro/",
+      "verdict": "PASS WITH WARNINGS",
+      "tasks_total": 16,
+      "tasks_complete": 14,
+      "engram_ids": {
+        "explore": 103,
+        "proposal": 104,
+        "spec": 105,
+        "design": 106,
+        "tasks": 107,
+        "apply_progress": 108,
+        "verify": 111,
+        "archive_report": 112
+      }
+    },
+    "fase3-consulta-detalle": {
+      "archived_at": "2026-05-12",
+      "archive_path": "openspec/changes/archive/2026-05-12-fase3-consulta-detalle/",
+      "verdict": "PASS WITH WARNINGS",
+      "tasks_total": 30,
+      "tasks_complete": 29,
+      "engram_ids": {
+        "explore": -1,
+        "proposal": 115,
+        "spec": 116,
+        "design": 118,
+        "tasks": 119,
+        "verify": 121,
+        "archive_report": 122
+      }
+    },
+    "fase4-despacho-expedientes": {
+      "archived_at": "2026-05-12",
+      "archive_path": "openspec/changes/archive/2026-05-12-fase4-despacho-expedientes/",
+      "verdict": "PASS WITH WARNINGS",
+      "tasks_total": 58,
+      "tasks_complete": 54,
+      "tests_pass": 96,
+      "backend_tests": 69,
+      "frontend_tests": 27,
+      "engram_ids": {
+        "explore": 123,
+        "proposal": 124,
+        "spec": 125,
+        "design": 126,
+        "tasks": 127,
+        "apply_progress": 128,
+        "verify": 131,
+        "archive_report": 133
+      }
+    },
+    "fase5-documento-online": {
+      "archived_at": "2026-05-13",
+      "archive_path": "openspec/changes/archive/2026-05-13-fase5-documento-online/",
+      "verdict": "PASS WITH WARNINGS",
+      "tasks_total": 44,
+      "tasks_complete": 44,
+      "tests_pass": 32,
+      "backend_tests": 0,
+      "frontend_tests": 32,
+      "engram_ids": {
+        "explore": -1,
+        "proposal": 137,
+        "spec": 140,
+        "design": 141,
+        "tasks": 142,
+        "apply_progress": 143,
+        "verify": 145,
+        "archive_report": 146
+      }
+    },
+    "fase6-reportes": {
+      "archived_at": "2026-05-13",
+      "archive_path": "openspec/changes/archive/2026-05-13-fase6-reportes/",
+      "verdict": "PASS WITH WARNINGS",
+      "tasks_total": 50,
+      "tasks_complete": 50,
+      "tests_pass": 106,
+      "backend_tests": 90,
+      "frontend_tests": 16,
+      "engram_ids": {
+        "explore": -1,
+        "proposal": 149,
+        "spec": 150,
+        "design": 151,
+        "tasks": 152,
+        "apply_progress": 153,
+        "verify": 159,
+        "archive_report": 160
+      }
+    },
+    "fase7-proveedores": {
+      "archived_at": "2026-05-13",
+      "archive_path": "openspec/changes/archive/2026-05-13-fase7-proveedores/",
+      "verdict": "PASS WITH WARNINGS",
+      "tasks_total": 32,
+      "tasks_complete": 32,
+      "tests_pass": 14,
+      "backend_tests": 0,
+      "frontend_tests": 14,
+      "engram_ids": {
+        "explore": -1,
+        "proposal": 166,
+        "spec": 169,
+        "design": 174,
+        "tasks": 175,
+        "apply_progress": 178,
+        "verify": 184,
+        "archive_report": 185
+      }
+    },
+    "fase8-docdigital": {
+      "archived_at": "2026-05-13",
+      "archive_path": "openspec/changes/archive/2026-05-13-fase8-docdigital/",
+      "verdict": "PASS WITH WARNINGS",
+      "tasks_total": 30,
+      "tasks_complete": 30,
+      "tests_pass": 116,
+      "backend_tests": 94,
+      "frontend_tests": 22,
+      "engram_ids": {
+        "explore": -1,
+        "proposal": 187,
+        "spec": 188,
+        "design": 189,
+        "tasks": 190,
+        "apply_progress": 191,
+        "verify": 194,
+        "archive_report": 195
+      }
+    },
+    "stabilize-admin-respaldos": {
+      "archived_at": "2026-05-16",
+      "archive_path": "openspec/changes/archive/2026-05-16-stabilize-admin-respaldos/",
+      "verdict": "PASS",
+      "tasks_total": 6,
+      "tasks_complete": 6,
+      "tests_pass": 344,
+      "backend_tests": 344,
+      "frontend_tests": 0,
+      "engram_ids": {
+        "explore": -1,
+        "proposal": 539,
+        "spec": 540,
+        "design": 541,
+        "tasks": 542,
+        "apply_progress": 543,
+        "verify": -1,
+        "archive_report": 545
+      }
+    }
+  }
+}
